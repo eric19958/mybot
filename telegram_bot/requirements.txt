@@ -1,0 +1,6 @@
+aiogram==3.13.1
+pydantic==2.7.4
+pydantic-settings==2.3.4
+uvloop==0.20.0; platform_system != 'Windows'
+python-dotenv==1.0.1
+pytest==8.2.2
